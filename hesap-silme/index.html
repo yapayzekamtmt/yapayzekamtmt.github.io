@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelimece hesap silme</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14102a);--ink:light-dark(#1f1534,#f1edff);--mut:light-dark(#5b5275,#b9b0d8);--band:#6d28d9;--kart:light-dark(#f6f3ff,#1f1940);--vurgu:#f97316}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Nunito Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:'Baloo 2',system-ui,sans-serif;line-height:1.1;margin:0}
+main{max-width:780px;margin:0 auto;padding:0 18px 48px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--band);color:#fff;padding:44px 18px 40px}
+header div{max-width:780px;margin:0 auto}
+header h1{font-size:clamp(34px,7vw,50px)}
+header p{margin:10px 0 0;font-size:18px;opacity:.95;max-width:60ch}
+</style>
+<header><div><h1>Kelimece hesap silme</h1><p>Kelimece: Kelime Sultanı uygulamasındaki hesabını ve ona bağlı tüm verilerini kalıcı olarak silebilirsin. Aşağıdaki iki yoldan birini kullan.</p></div></header>
+<main>
+<style>
+section{margin-top:30px}
+h2{font-size:28px;margin-bottom:10px}
+ol{padding-left:22px;margin:0}li{margin:6px 0}
+.kart{background:var(--kart);border-radius:18px;padding:20px 22px}
+.eposta{display:inline-block;margin-top:6px;font-weight:700;font-size:19px;color:var(--vurgu);word-break:break-all}
+table{width:100%;border-collapse:collapse}td{padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--mut) 30%,transparent);vertical-align:top}
+td:first-child{font-weight:700;width:38%;padding-right:14px}
+small{color:var(--mut)}
+</style>
+<section class="kart"><h2>1. Uygulamanın içinden (hemen)</h2>
+<ol><li>Kelimece'yi aç ve hesabınla giriş yap.</li><li>Alttaki menüden <b>Profil</b> sekmesine git.</li><li><b>Hesap</b> bölümünde <b>“Hesabımı sil”</b> düğmesine dokun.</li><li>Onaylayınca hesabın ve buluttaki verilerin hemen silinir.</li></ol></section>
+<section class="kart"><h2>2. E-postayla talep</h2>
+<p style="margin:0">Uygulamaya giremiyorsan, hesabında kayıtlı e-posta adresinden şu adrese “Hesap silme” konulu bir e-posta gönder:</p>
+<span class="eposta">appkelimece@gmail.com</span>
+<p style="margin:10px 0 0">E-postada hesabının e-posta adresini ve takma adını yaz. Talebin en geç <b>7 gün</b> içinde işlenir ve sana bilgi verilir.</p></section>
+<section><h2>Silinen veriler</h2>
+<table>
+<tr><td>Hesap bilgileri</td><td>E-posta adresi ve giriş kaydı (Firebase Authentication)</td></tr>
+<tr><td>Oyun verileri</td><td>Altın, seviye, lig, eşyalar, istatistikler ve bulut kaydı</td></tr>
+<tr><td>Profil</td><td>Takma ad, profil resmi, kapak, imza, rozetler ve hediye duvarı</td></tr>
+<tr><td>Çevrimiçi veriler</td><td>Skor tablosu kayıtları ve oyuncu durumu</td></tr>
+</table></section>
+<section><h2>Saklanan veriler</h2>
+<p style="margin:0">Google Play üzerinden yapılan satın alma kayıtları, yasal yükümlülükler nedeniyle Google tarafından saklanır; bunlar Kelimece'nin elinde değildir. Hata kayıtları kimliksizdir ve en fazla 90 gün içinde kendiliğinden silinir.</p></section>
+<section><small>Geliştirici: Kelimece · İletişim: appkelimece@gmail.com · <a href="../gizlilik/">Gizlilik politikası</a></small></section>
+</main>
+</body></html>

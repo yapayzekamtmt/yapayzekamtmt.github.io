@@ -1,56 +1,56 @@
 # Kelimece Gizlilik Politikası
 
-**Son güncelleme:** 7 Ekim 2026
+**Son güncelleme:** 27 Aralık 2026
+**Uygulama:** Kelimece: Kelime Sultanı (com.kelimece.oyun)
+**İletişim:** appkelimece@gmail.com
 
-Bu politika, **Kelimece** adlı Android uygulamasının (paket adı: `com.kelimece.oyun`) hangi verileri işlediğini açıklar.
+Tam metin ve hesap silme:
 
-## 1. Bizim topladığımız veriler
+- Gizlilik politikası: https://yapayzekamtmt.github.io/gizlilik/
+- Hesap silme: https://yapayzekamtmt.github.io/hesap-silme/
 
-Kelimece üyelik istemez ve bize ait bir sunucuya veri göndermez. Oyun ilerlemen (çözdüğün kelimeler, yıldızlar, rozetler, jokerler, ayarlar) yalnızca kendi cihazında saklanır. Uygulamayı kaldırdığında ya da uygulama verilerini temizlediğinde bu bilgiler silinir.
+## 1. Topladığımız bilgiler
 
-## 2. Reklamlar ve Google AdMob
+- **Hesap bilgisi:** e-posta adresin; Google ile girdiysen Google hesabındaki ad ve e-posta. Şifreni biz görmeyiz; Google'ın giriş servisinde (Firebase Authentication) şifreli tutulur.
+- **Oyun verisi:** altın, seviye, lig, rozetler, çanta, takma ad, avatar ve oyun ilerlemen.
+- **Profil:** isteğe bağlı olarak eklediğin profil resmi, kapak ve şahsi imza ile aldığın hediyelerin sayısı.
+- **Çevrimiçi oyun verisi:** masalardaki hamlelerin, hazır sohbet mesajların ve gönderdiğin hediyeler.
+- **Satın almalar:** Google Play'in verdiği sipariş fişi ve ürün kimliği. Kart ve ödeme bilgilerini biz görmeyiz.
+- **Cihaz ve kullanım bilgisi:** uygulama sürümü, cihaz modeli, anonim kullanım istatistikleri ve çökme kayıtları.
+- **Reklam kimliği ve yaklaşık konum:** reklamları göstermek ve ölçmek için Google AdMob tarafından kullanılır.
 
-Uygulama, isteğe bağlı ödüllü reklamları göstermek için Google AdMob hizmetini kullanır. Reklam gösterilebilmesi için Google, cihazından şu verileri toplayabilir ve işleyebilir:
+## 2. Bilgileri neden kullanıyoruz
 
-- Reklam kimliği ve diğer cihaz tanımlayıcıları
-- IP adresi (yaklaşık konumu belirlemek için kullanılabilir)
-- Cihaz ve uygulama bilgileri (model, işletim sistemi sürümü, dil)
-- Reklamlarla etkileşim (gösterim, tıklama, izleme süresi)
-- Tanılama verileri (çökme ve performans bilgileri)
+Hesabını açmak ve giriş yapmanı sağlamak; ilerlemeni buluta kaydetmek; çevrimiçi masaları, ligi, sıralamayı ve profilleri çalıştırmak; satın aldıklarını teslim etmek; hataları düzeltmek; ücretsiz sürümde reklam göstermek. Bilgilerini satmayız ve reklam amacıyla üçüncü kişilere vermeyiz.
 
-Bu veriler Google tarafından reklam sunmak, reklam performansını ölçmek ve dolandırıcılığı önlemek amacıyla kullanılır. Ayrıntılar:
+## 3. Kullandığımız hizmetler
 
-- [Google, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullanır?](https://policies.google.com/technologies/partner-sites)
-- [Google Gizlilik Politikası](https://policies.google.com/privacy)
+Google Firebase (giriş, bulut kaydı, profil verileri, istatistik, çökme raporları), Google AdMob (reklamlar), Google Play Faturalandırma (satın almalar). Bu hizmetlerin kendi kuralları da geçerlidir: https://policies.google.com/privacy
 
-## 3. Reklam tercihlerin
+## 4. Diğer oyuncuların gördükleri
 
-Android cihazında **Ayarlar > Google > Reklamlar** bölümünden reklam kimliğini sıfırlayabilir ya da silebilirsin. Reklam kimliği silindiğinde kişiselleştirilmiş reklamlar gösterilmez.
+Takma adın, avatarın, seviyen, lig bilgin ve profiline eklediklerin (profil resmi, kapak, imza, rozetler, hediye duvarı). E-posta adresin kimseye gösterilmez. Uygunsuz profil resimleri bildirilebilir ve kaldırılır.
 
-Reklam izlemek zorunlu değildir; reklam yalnızca sen istediğinde açılır ve uygulama reklamsız da oynanabilir.
+## 5. Bilgisayar oyuncular
 
-## 4. Çocuklar
+Çevrimiçi rakip bulunamadığında masalara ve lig gruplarına bilgisayar oyuncular katılabilir.
 
-Kelimece 13 yaşından küçük çocukları hedeflemez ve onlardan bilerek kişisel veri toplamaz.
+## 6. Saklama süresi ve silme
 
-## 5. Verilerin paylaşımı ve silinmesi
+Verilerin hesabın açık olduğu sürece saklanır. Uygulamada Profil › Hesap › "Hesabımı sil" ile hesabını, buluttaki tüm verini ve profilini kalıcı olarak silebilirsin. Uygulamaya giremiyorsan appkelimece@gmail.com adresine "Hesap silme" konulu e-posta gönder; talebin en geç 7 gün içinde işlenir. Anonim çökme kayıtları en fazla 90 gün tutulur. Satın alma kayıtları yasal zorunluluk nedeniyle Google Play tarafından saklanabilir.
 
-Yukarıda açıklanan reklam verileri dışında hiçbir veri üçüncü taraflarla paylaşılmaz. Bizde saklanan kişisel verin olmadığı için silinmesini isteyebileceğin bir kayıt da yoktur. Google'ın işlediği veriler için Google hesabının gizlilik ayarlarını kullanabilirsin.
+## 7. Çocuklar
 
-## 6. Değişiklikler
+Kelimece 13 yaşından küçük çocuklara yönelik değildir. 13 yaşından küçük birine ait bilgi toplandığını fark edersek bu bilgiyi sileriz.
 
-Bu politika güncellenirse yeni sürüm bu sayfada yayınlanır ve üstteki tarih değişir.
+## 8. Güvenlik
 
-## 7. İletişim
+Bağlantılar şifrelidir (HTTPS). Sunucudaki verilere yalnızca hesap sahibi yazabilir.
 
-Sorular için Kelimece'nin Google Play mağaza sayfasında yer alan geliştirici e-posta adresinden bize ulaşabilirsin.
+## 9. Hakların
 
----
+Verilerine erişmeyi, düzeltilmesini veya silinmesini isteyebilirsin. KVKK ve GDPR kapsamındaki hakların saklıdır.
 
-## Privacy Policy (English summary)
+## 10. İletişim
 
-Kelimece (`com.kelimece.oyun`) does not require an account and does not send data to any server operated by the developer. Game progress is stored only on your device.
-
-The app shows optional rewarded ads through Google AdMob. To serve ads, Google may collect and process the advertising ID and other device identifiers, IP address (which may be used to estimate approximate location), device and app information, ad interaction data, and diagnostic data. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
-
-You can reset or delete your advertising ID in **Settings > Google > Ads** on your Android device. Watching ads is optional. The app is not directed at children under 13. For questions, use the developer email shown on the app's Google Play store page.
+appkelimece@gmail.com
