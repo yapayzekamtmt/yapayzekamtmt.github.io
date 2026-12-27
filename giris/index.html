@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Kelimece · Google ile giriş</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100dvh; display: grid; place-items: center; padding: 24px 18px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #2b1d0e;
+    background: radial-gradient(circle at 15% 20%, rgb(255 255 255 / .5) 0 2px, transparent 3px) 0 0 / 26px 26px, radial-gradient(120% 70% at 50% 0%, #ffe7b3, #fff6e3 55%, #fff); }
+  main { width: min(400px, 100%); display: grid; gap: 16px; text-align: center; }
+  .logo { display: flex; justify-content: center; gap: 4px; }
+  .logo i { display: grid; place-items: center; width: 34px; height: 38px; border-radius: 10px; font-style: normal; font-weight: 900; font-size: 1.2rem; color: #fff; background: linear-gradient(180deg, #fb923c, #ea580c); box-shadow: 0 4px 0 #9a3412; }
+  .logo i:nth-child(3n+2) { background: linear-gradient(180deg, #4ade80, #16a34a); box-shadow: 0 4px 0 #166534; }
+  .logo i:nth-child(3n) { background: linear-gradient(180deg, #60a5fa, #2563eb); box-shadow: 0 4px 0 #1e3a8a; }
+  h1 { margin: 8px 0 0; font-size: 1.6rem; }
+  p { margin: 0; color: #78716c; line-height: 1.45; }
+  .kart { display: grid; gap: 14px; padding: 20px 16px; border-radius: 24px; background: #fff; box-shadow: 0 0 0 2px #fde68a, 0 10px 30px rgb(120 53 15 / .14); }
+  button, a.btn { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 15px; border: 0; border-radius: 16px; font: inherit; font-size: 1.05rem; font-weight: 800; text-decoration: none; cursor: pointer; }
+  .google { color: #1f1f1f; background: #fff; box-shadow: inset 0 0 0 2px #dadce0, 0 3px 0 #dadce0; }
+  .google svg { width: 22px; height: 22px; }
+  .don { color: #fff; background: linear-gradient(180deg, #fb923c, #ea580c); box-shadow: 0 5px 0 #9a3412; }
+  .mesaj { min-height: 1.2em; font-weight: 700; font-size: .9rem; }
+  .hata { color: #dc2626; } .tamam { color: #15803d; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo"><i>K</i><i>E</i><i>L</i><i>İ</i><i>M</i><i>E</i><i>C</i><i>E</i></div>
+  <h1 id="baslik">Google ile giriş</h1>
+  <p id="alt">Google hesabınla giriş yap, ardından Kelimece'ye dön.</p>
+  <div class="kart">
+    <button class="google" id="btnGoogle"><svg viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Google ile devam et</button>
+    <a class="btn don" id="btnDon" hidden href="intent://giris#Intent;scheme=kelimece;package=com.kelimece.oyun;end">▶ Kelimece'ye dön</a>
+    <p class="mesaj" id="mesaj" role="status"></p>
+  </div>
+  <p style="font-size:.78rem">E-postan yalnızca giriş ve ilerlemenin hesabına kaydedilmesi için kullanılır.</p>
+</main>
+<script type="module">
+  import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
+  import { getAuth, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
+
+  const app = initializeApp({ apiKey: 'AIzaSyDYQ0zxeyAlFvjKjwRIIVwFYNomeWupzA4', authDomain: 'kelimece-9ed78.firebaseapp.com', projectId: 'kelimece-9ed78' });
+  const auth = getAuth(app);
+  const DB = ['https://kelimece-9ed78-default-rtdb.firebaseio.com', 'https://kelimece-9ed78-default-rtdb.europe-west1.firebasedatabase.app'];
+  const n = (new URLSearchParams(location.search).get('n') || sessionStorage.getItem('kelimece_n') || '').toUpperCase();
+  if (n) sessionStorage.setItem('kelimece_n', n);
+  const $ = (id) => document.getElementById(id);
+  const durum = (m, t = '') => { $('mesaj').textContent = m; $('mesaj').className = `mesaj ${t}`; };
+  if (!/^[A-Z0-9]{16,40}$/.test(n)) { durum('Bu sayfayı Kelimece uygulamasındaki "Google ile devam et" düğmesiyle aç.', 'hata'); $('btnGoogle').disabled = true; }
+
+  async function teslimEt(user) {
+    durum('⏳ Kelimece\'ye aktarılıyor…');
+    const t = await user.getIdToken(), veri = JSON.stringify({ r: user.refreshToken, e: user.email || '', t: { '.sv': 'timestamp' } });
+    let ok = false;
+    for (const db of DB) {
+      try { const r = await fetch(`${db}/giris/${n}.json?auth=${encodeURIComponent(t)}`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: veri }); if (r.ok) { ok = true; break; } } catch { /* sıradaki */ }
+    }
+    if (!ok) return durum('Aktarılamadı. Biraz sonra tekrar dene.', 'hata');
+    $('baslik').textContent = '✅ Giriş yapıldı';
+    $('alt').textContent = `${user.email || 'Hesabın'} ile giriş yaptın. Şimdi Kelimece'ye dön; oturumun birkaç saniye içinde açılır.`;
+    $('btnGoogle').hidden = true; $('btnDon').hidden = false; durum('');
+    sessionStorage.removeItem('kelimece_n');
+    setTimeout(() => { location.href = $('btnDon').href; }, 600);
+  }
+  getRedirectResult(auth).then((s) => s?.user && teslimEt(s.user)).catch((e) => durum(`Giriş yapılamadı (${e.code || e.message}).`, 'hata'));
+  $('btnGoogle').onclick = async () => {
+    durum('');
+    const p = new GoogleAuthProvider(); p.setCustomParameters({ prompt: 'select_account' });
+    try { const s = await signInWithPopup(auth, p); await teslimEt(s.user); }
+    catch (e) {
+      if (['auth/popup-blocked', 'auth/operation-not-supported-in-this-environment'].includes(e.code)) return signInWithRedirect(auth, p);
+      if (e.code === 'auth/popup-closed-by-user' || e.code === 'auth/cancelled-popup-request') return durum('Giriş iptal edildi.', 'hata');
+      durum(`Giriş yapılamadı (${e.code || e.message}).`, 'hata');
+    }
+  };
+</script>
+</body>
+</html>
